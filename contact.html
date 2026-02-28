@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Tadelakt Dream Craft</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Notre CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+    
+</head>
+<body>
+
+<!-- Navigation (identique) -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <span class="brand-text">TADELAKT DREAM CRAFT</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="savoir-faire.html">Notre Savoir-faire</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="realisations.html">Réalisations</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="contact.html">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="page-hero" style="height: 40vh; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; text-align: center; color: white;">
+    <div class="container">
+        <h1 class="display-3 mb-3 animate-fade-in">CONTACTEZ-NOUS</h1>
+        <p class="lead fs-3 animate-fade-in-delay">Donnez vie à votre projet</p>
+    </div>
+</section>
+
+<!-- Section Contact -->
+<section class="py-5">
+    <div class="container">
+        <div class="row">
+            <!-- Informations de contact -->
+            <div class="col-lg-4 mb-4">
+                <div class="contact-info-card">
+                    <h2 class="h3 mb-4">TADELAKT DREAM CRAFT</h2>
+                    <p class="mb-4">Artisans du tadelakt depuis 2010, nous mettons notre passion et notre savoir-faire au service de vos projets les plus exigeants.</p>
+                    
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="contact-icon me-3">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <strong>Showroom :</strong><br>
+                            15 Rue des Artisans, 69002 Lyon
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="contact-icon me-3">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div>
+                            <strong>Téléphone :</strong><br>
+                            +33 (0)6 XX XX XX XX
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="contact-icon me-3">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <strong>Email :</strong><br>
+                            contact@tadelakt-dream-craft.fr
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="contact-icon me-3">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <strong>Horaires :</strong><br>
+                            <div class="schedule-item">
+                                <span class="schedule-day">Lun - Ven</span>
+                                <span>9h - 19h</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span class="schedule-day">Samedi</span>
+                                <span>Sur rendez-vous</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span class="schedule-day">Dimanche</span>
+                                <span>Fermé</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <h4 class="h5">Suivez-nous</h4>
+                        <div class="social-links">
+                            <a href="#" class="btn btn-outline-primary btn-sm me-2"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="btn btn-outline-primary btn-sm me-2"><i class="fab fa-pinterest"></i></a>
+                            <a href="#" class="btn btn-outline-primary btn-sm"><i class="fab fa-facebook"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Formulaire de contact -->
+            <div class="col-lg-8">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-4 p-lg-5">
+                        <h2 class="h3 mb-4">ENVOYEZ-NOUS UN MESSAGE</h2>
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="nom" class="form-label">Nom *</label>
+                                    <input type="text" class="form-control" id="nom" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="prenom" class="form-label">Prénom *</label>
+                                    <input type="text" class="form-control" id="prenom" required>
+                                </div>
+                            </div>
+                            
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">Email *</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="telephone" class="form-label">Téléphone</label>
+                                    <input type="tel" class="form-control" id="telephone">
+                                </div>
+                            </div>
+                            
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="projet" class="form-label">Type de projet *</label>
+                                    <select class="form-select" id="projet" required>
+                                        <option value="">Sélectionnez...</option>
+                                        <option value="salle-de-bain">Salle de bain</option>
+                                        <option value="cuisine">Cuisine</option>
+                                        <option value="interieur">Intérieur</option>
+                                        <option value="exterieur">Extérieur / Fontaine</option>
+                                        <option value="autre">Autre</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="surface" class="form-label">Surface approximative (m²)</label>
+                                    <input type="number" class="form-control" id="surface" min="0" step="1">
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="code_postal" class="form-label">Code postal / Ville</label>
+                                <input type="text" class="form-control" id="code_postal">
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message *</label>
+                                <textarea class="form-control" id="message" rows="5" required></textarea>
+                            </div>
+                            
+                            <div class="mb-3 form-check">
+                                <input type="checkbox" class="form-check-input" id="rgpd" required>
+                                <label class="form-check-label small" for="rgpd">
+                                    J'accepte que mes données soient traitées pour me recontacter. *
+                                </label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary w-100 py-3">
+                                <i class="fas fa-paper-plane me-2"></i>Envoyer le message
+                            </button>
+                        </form>
+                        
+                        <!-- Message de confirmation -->
+                        <div id="confirmationMessage" class="alert alert-success mt-3 d-none">
+                            <i class="fas fa-check-circle me-2"></i>
+                            Votre message a bien été envoyé ! Nous vous répondrons dans les plus brefs délais.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Section Carte -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="section-title text-center">NOUS RENDRE VISITE</h2>
+        <div class="divider"></div>
+        
+        <div class="map-container">
+            <!-- Ici, intégrez votre carte Google Maps ou OpenStreetMap -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2783.0456725633647!2d4.835317315568073!3d45.76402297910515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47f4ea516ae88797%3A0x408ab2ae4bb21f0!2sLyon!5e0!3m2!1sfr!2sfr!4v1620000000000!5m2!1sfr!2sfr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+        
+        <div class="row mt-4">
+            <div class="col-md-4 text-center">
+                <i class="fas fa-train text-primary fa-2x mb-2"></i>
+                <h5>Métro</h5>
+                <p>Ligne A, station "Perrache"</p>
+            </div>
+            <div class="col-md-4 text-center">
+                <i class="fas fa-parking text-primary fa-2x mb-2"></i>
+                <h5>Parking</h5>
+                <p>Parking Lyon - Parc Auto</p>
+            </div>
+            <div class="col-md-4 text-center">
+                <i class="fas fa-wheelchair text-primary fa-2x mb-2"></i>
+                <h5>Accessibilité</h5>
+                <p>Entrée accessible aux PMR</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer (identique) -->
+<footer class="py-4 bg-dark text-white">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <p class="mb-0">© 2024 Tadelakt Dream Craft - Tous droits réservés</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+                <a href="#" class="text-white me-3">Mentions légales</a>
+                <a href="#" class="text-white me-3">Politique de confidentialité</a>
+                <a href="#" class="text-white me-2"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-white me-2"><i class="fab fa-pinterest"></i></a>
+                <a href="#" class="text-white"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    // Gestionnaire du formulaire de contact
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        // Simuler l'envoi du formulaire
+        const confirmation = document.getElementById('confirmationMessage');
+        confirmation.classList.remove('d-none');
+        
+        // Réinitialiser le formulaire
+        this.reset();
+        
+        // Faire défiler jusqu'au message de confirmation
+        confirmation.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        
+        // Cacher le message après 5 secondes
+        setTimeout(() => {
+            confirmation.classList.add('d-none');
+        }, 5000);
+    });
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

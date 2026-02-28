@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Réalisations - Tadelakt Dream Craft</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Lightbox pour la galerie -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Notre CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/realisations.css">
+    
+</head>
+<body>
+
+<!-- Navigation (identique) -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <span class="brand-text">TADELAKT DREAM CRAFT</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="savoir-faire.html">Notre Savoir-faire</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="realisations.html">Réalisations</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="page-hero" style="height: 50vh; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; text-align: center; color: white;">
+    <div class="container">
+        <h1 class="display-3 mb-3 animate-fade-in">NOS RÉALISATIONS</h1>
+        <p class="lead fs-3 animate-fade-in-delay">L'excellence du tadelakt en images</p>
+    </div>
+</section>
+
+<!-- Galerie -->
+<section class="py-5">
+    <div class="container">
+        <!-- Filtres -->
+        <div class="gallery-filter text-center">
+            <button class="filter-btn active" data-filter="all">Tous</button>
+            <button class="filter-btn" data-filter="salle-de-bain">Salles de bain</button>
+            <button class="filter-btn" data-filter="cuisine">Cuisines</button>
+            <button class="filter-btn" data-filter="interieur">Intérieurs</button>
+            <button class="filter-btn" data-filter="exterieur">Fontaines & Extérieurs</button>
+        </div>
+        
+        <!-- Grille de photos -->
+        <div class="row gallery-grid">
+            <!-- Salle de bain 1 -->
+            <div class="col-lg-4 col-md-6 gallery-item-container" data-category="salle-de-bain">
+                <div class="gallery-item">
+                    <span class="category-badge">Salle de bain</span>
+                    <a href="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" data-lightbox="gallery" data-title="Salle de bain ocre rouge">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Salle de bain ocre rouge" class="img-fluid">
+                    </a>
+                    <div class="overlay">
+                        <h5>Salle de bain ocre rouge</h5>
+                        <p class="small">Douche à l'italienne et vasque assortie</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Salle de bain 2 -->
+            <div class="col-lg-4 col-md-6 gallery-item-container" data-category="salle-de-bain">
+                <div class="gallery-item">
+                    <span class="category-badge">Salle de bain</span>
+                    <a href="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" data-lightbox="gallery" data-title="Douche beige sable">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Douche beige sable" class="img-fluid">
+                    </a>
+                    <div class="overlay">
+                        <h5>Douche beige sable</h5>
+                        <p class="small">Niches et banquette intégrées</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Salle de bain 3 -->
+            <div class="col-lg-4 col-md-6 gallery-item-container" data-category="salle-de-bain">
+                <div class="gallery-item">
+                    <span class="category-badge">Salle de bain</span>
+                    <a href="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" data-lightbox="gallery" data-title="Baignoire en tadelakt">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Baignoire en tadelakt" class="img-fluid">
+                    </a>
+                    <div class="overlay">
+                        <h5>Baignoire en tadelakt</h5>
+                        <p class="small">Vert amande, forme organique</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Cuisine 1 -->
+            <div class="col-lg-4 col-md-6 gallery-item-container" data-category="cuisine">
+                <div class="gallery-item">
+                    <span class="category-badge">Cuisine</span>
+                    <a href="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" data-lightbox="gallery" data-title="Crédence terre cuite">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Crédence terre cuite" class="img-fluid">
+                    </a>
+                    <div class="overlay">
+                        <h5>Crédence terre cuite</h5>
+                        <p class="small">Avec évier intégré</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Cuisine 2 -->
+            <div class="col-lg-4 col-md-6 gallery-item-container" data-category="cuisine">
+                <div class="gallery-item">
+                    <span class="category-badge">Cuisine</span>
+                    <a href="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" data-lightbox="gallery" data-title="Îlot central">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Îlot central" class="img-fluid">
+                    </a>
+                    <div class="overlay">
+                        <h5>Îlot central</h5>
+                        <p class="small">Plan de travail en tadelakt noir</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Cuisine 3 -->
+            <div class="col-lg-4 col-md-6 gallery-item-container" data-category="cuisine">
+                <div class="gallery-item">
+                    <span class="category-badge">Cuisine</span>
+                    <a href="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" data-lightbox="gallery" data-title="Cuisine complète">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cuisine complète" class="img-fluid">
+                    </a>
+                    <div class="overlay">
+                        <h5>Cuisine complète</h5>
+                        <p class="small">Murs et crédence en beige lin</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Intérieur 1 -->
+            <div class="col-lg-4 col-md-6 gallery-item-container" data-category="interieur">
+                <div class="gallery-item">
+                    <span class="category-badge">Intérieur</span>
+                    <a href="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" data-lightbox="gallery" data-title="Mur de salon">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mur de salon" class="img-fluid">
+                    </a>
+                    <div class="overlay">
+                        <h5>Mur de salon</h5>
+                        <p class="small">Brun cuivré avec cheminée</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Intérieur 2 -->
+            <div class="col-lg-4 col-md-6 gallery-item-container" data-category="interieur">
+                <div class="gallery-item">
+                    <span class="category-badge">Intérieur</span>
+                    <a href="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" data-lightbox="gallery" data-title="Entrée">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Entrée" class="img-fluid">
+                    </a>
+                    <div class="overlay">
+                        <h5>Entrée</h5>
+                        <p class="small">Mur ocre jaune et banquette</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Intérieur 3 -->
+            <div class="col-lg-4 col-md-6 gallery-item-container" data-category="interieur">
+                <div class="gallery-item">
+                    <span class="category-badge">Intérieur</span>
+                    <a href="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" data-lightbox="gallery" data-title="Chambre">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Chambre" class="img-fluid">
+                    </a>
+                    <div class="overlay">
+                        <h5>Chambre</h5>
+                        <p class="small">Tête de lit en tadelakt gris perle</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Extérieur 1 -->
+            <div class="col-lg-4 col-md-6 gallery-item-container" data-category="exterieur">
+                <div class="gallery-item">
+                    <span class="category-badge">Fontaine</span>
+                    <a href="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" data-lightbox="gallery" data-title="Fontaine traditionnelle">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fontaine traditionnelle" class="img-fluid">
+                    </a>
+                    <div class="overlay">
+                        <h5>Fontaine traditionnelle</h5>
+                        <p class="small">Vert de terre, jardin andalou</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Extérieur 2 -->
+            <div class="col-lg-4 col-md-6 gallery-item-container" data-category="exterieur">
+                <div class="gallery-item">
+                    <span class="category-badge">Extérieur</span>
+                    <a href="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" data-lightbox="gallery" data-title="Bassin">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Bassin" class="img-fluid">
+                    </a>
+                    <div class="overlay">
+                        <h5>Bassin</h5>
+                        <p class="small">Bleu Majorelle, jardin paysager</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Extérieur 3 -->
+            <div class="col-lg-4 col-md-6 gallery-item-container" data-category="exterieur">
+                <div class="gallery-item">
+                    <span class="category-badge">Extérieur</span>
+                    <a href="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" data-lightbox="gallery" data-title="Mur extérieur">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mur extérieur" class="img-fluid">
+                    </a>
+                    <div class="overlay">
+                        <h5>Mur extérieur</h5>
+                        <p class="small">Façade en tadelakt terre cuite</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Section Inspiration -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-8">
+                <h3 class="h2">UNE IDÉE POUR VOTRE PROJET ?</h3>
+                <p class="lead mb-0">Inspirez-vous de nos réalisations et contactez-nous pour créer votre propre chef-d'œuvre.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+                <a href="contact.html" class="btn btn-primary btn-lg">Discuter de mon projet</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer (identique) -->
+<footer class="py-4 bg-dark text-white">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <p class="mb-0">© 2024 Tadelakt Dream Craft - Tous droits réservés</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+                <a href="#" class="text-white me-3">Mentions légales</a>
+                <a href="#" class="text-white me-3">Politique de confidentialité</a>
+                <a href="#" class="text-white me-2"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-white me-2"><i class="fab fa-pinterest"></i></a>
+                <a href="#" class="text-white"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+<script>
+    // Filtre de galerie
+    document.addEventListener('DOMContentLoaded', function() {
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item-container');
+        
+        filterButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                // Active button
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+                
+                const filterValue = this.getAttribute('data-filter');
+                
+                galleryItems.forEach(item => {
+                    if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // Lightbox options
+        lightbox.option({
+            'resizeDuration': 200,
+            'wrapAround': true,
+            'albumLabel': 'Image %1 sur %2'
+        });
+    });
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>
